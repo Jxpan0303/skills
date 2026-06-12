@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Outline"
+  short_description: "Extract paper writing logic into Word notes and flowcharts."
+  default_prompt: "Use $writing-outline to turn this paper into a Word writing-logic outline and a flowchart."

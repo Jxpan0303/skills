@@ -1,0 +1,3 @@
+display_name: Literature Incremental Update
+short_description: Update literature knowledge bases.
+default_prompt: 启动文献增量更新流程
